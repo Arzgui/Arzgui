@@ -33,5 +33,7 @@ Schedules asynchronous jobs through an API and a CLI, with persistent job record
 
 During a seven-month internship at [Medulla](https://github.com/Arzgui/medulla), I worked on log collection with Fluent Bit, Data Prepper and OpenSearch. I also built Python prototypes for vulnerability tracking and documentation workflows.
 
+[Read the Natsu / Medulla case study](https://github.com/Arzgui/Arzgui/blob/main/etude-de-cas-natsu-medulla.md#english)
+
 **Tools I work with**  
 Python · REST & XML-RPC APIs · Linux · Docker · GitHub Actions · OpenSearch · Fluent Bit · Data Prepper
