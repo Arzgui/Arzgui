@@ -2,6 +2,8 @@
 <p align="center"><strong>IT Integration · Python Automation · Observability</strong></p>
 <p align="center"><strong>Open to CDI/CDD</strong> · Grand Est &amp; Luxembourg · <a href="https://linkedin.com/in/abdelkarimrezgui">LinkedIn</a></p>
 
+<p align="center"><a href="https://github.com/Arzgui/Arzgui/blob/main/README.fr.md">Français</a> · <strong>English</strong></p>
+
 ---
 
 ## Featured projects
