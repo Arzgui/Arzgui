@@ -32,5 +32,7 @@ Planifie des tâches asynchrones via une API et une interface en ligne de comman
 
 Pendant mon stage de sept mois chez [Medulla](https://github.com/Arzgui/medulla), j’ai travaillé sur la collecte de journaux avec Fluent Bit, Data Prepper et OpenSearch. J’ai aussi développé des prototypes Python pour le suivi des vulnérabilités et l’automatisation de la documentation.
 
+[Lire l’étude de cas Natsu / Medulla](https://github.com/Arzgui/Arzgui/blob/main/etude-de-cas-natsu-medulla.md#français)
+
 **Outils et technologies**  
 Python · API REST et XML-RPC · Linux · Docker · GitHub Actions · OpenSearch · Fluent Bit · Data Prepper
