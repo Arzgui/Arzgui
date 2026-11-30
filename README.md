@@ -1,65 +1,24 @@
-<div align="center">
+# Abdelkarim Rezgui
 
-<h1>Abdelkarim&nbsp; R .</h1>
+**IT Integration · Python Automation · Observability**
 
-<p><em>I build backend tools and automation that solve real technical problems —<br>
-APIs, data pipelines, and observability.</em></p>
+I build API integrations, automate operational tasks and make application logs usable for troubleshooting and alerting. During a seven-month internship at Medulla, I worked on log collection with Fluent Bit, Data Prepper and OpenSearch, and built Python prototypes for vulnerability tracking and documentation workflows.
 
-</div>
+**Open to permanent and fixed-term roles (CDI/CDD)** in application integration, application support and monitoring across Grand Est and Luxembourg.
 
----
+## Selected projects
 
-```yaml
-# profile
-role:        "Backend Developer (Automation & Integration)"
-background:  "dev training + hands-on projects in logs, APIs and automation"
-strength:    "I connect systems, automate workflows and make them observable"
+| Project | What to look at |
+| --- | --- |
+| [CloudObsInfra](https://github.com/Arzgui/CloudObsInfra) | FastAPI demo that sends structured application logs to OpenSearch, with Docker Compose, Terraform and GitHub Actions configuration. |
+| [BookStack translation automation](https://github.com/Arzgui/Traduction-Automatis-Bookstack) | Python integration between BookStack and LibreTranslate, with a webhook and a mapping between source and translated content. |
+| [Job Runner](https://github.com/Arzgui/job-runner) | Asynchronous job scheduler with an API, CLI, persistence and tests. |
+| [Théâtre augmenté](https://github.com/Arzgui/theatre-augmente-securite) | Prototype for routing real-time signals with Node-RED and visualising them in OpenSearch. |
+| [UEBA log detection](https://github.com/Arzgui/UEBA) | Prototype for collecting Windows events and configuring detection rules and dashboards. |
+| [Medulla](https://github.com/Arzgui/medulla) | RMM project related to my internship work on Python vulnerability checks using inventory data. |
 
-# looking for
-status:      "seeking a work-study position"
-targets:     ["Backend Developer", "Python Developer", "Technical Support / Integration"]
-location:    "Grand Est · Luxembourg · remote"
-```
+## Technical skills
 
----
+Python · REST and XML-RPC APIs · Linux · Docker · GitHub Actions · OpenSearch · Fluent Bit · Data Prepper
 
-**Core focus**
-`backend development` · `automation` · `APIs` · `log pipelines` · `integration`
-
----
-
-## Projects
-
-| Repo                                                                            | What it does                                                                  | Stack                                             |
-| ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------- |
-| [UEBA](https://github.com/Arzgui/UEBA)                                          | Log pipeline with detection rules and dashboards (Windows logs, MITRE ATT&CK) | `Python` `OpenSearch` `Fluent Bit` `Data Prepper` |
-| [job-runner](https://github.com/Arzgui/job-runner)                              | Async job scheduler with API + CLI, persistence and testing                   | `FastAPI` `SQLModel` `pytest`                     |
-| [bookstack-translate](https://github.com/Arzgui/Traduction-Automatis-Bookstack) | Event-driven pipeline for automated documentation translation                 | `Python` `FastAPI` `API`                          |
-| [theatre-augmente](https://github.com/Arzgui/theatre-augmente-securite)         | Real-time signal routing into an observability stack                          | `Node-RED` `OpenSearch`                           |
-| [medulla](https://github.com/Arzgui/medulla)                 | Security module with CVE logic and API integration                            | `Python` `XML-RPC` `Docker`                       |
-
----
-
-## Skills
-
-**Backend & Automation**
-Python · FastAPI · REST APIs · scripting · JSON/XML
-
-**Observability & Data**
-OpenSearch · Fluent Bit · Data Prepper · log analysis
-
-**Tools & Environment**
-Linux · Git · Docker 
-
-**Other**
-Java · JavaScript 
-
----
-
-
-
-<div align="center">
-
-[`LinkedIn`](https://linkedin.com/in/abdelkarimrezgui) · [`GitHub`](https://github.com/Arzgui)
-
-</div>
+[LinkedIn](https://linkedin.com/in/abdelkarimrezgui)
